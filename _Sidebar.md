@@ -1,18 +1,18 @@
 # Introduction
 * [Home][home]
 
-# 하드웨어
+# Hardware
 * [부품][hwcomp]
 * [연결도][hwconn]
 
-# 소프트웨어
+# Software
 * [Architecture][archi]
 
-# 웹 컨트롤러
+# Web Controller
 * [페이지구성][webctrl]
 * [데이터베이스][webdb]
 
-# 기기제어(RaspberryPi)
+# Raspberry Pi
 * [OS설치][raspbian]
 * [Samba setting][setsamba]
 * [Run automatically after boot][autostart]
