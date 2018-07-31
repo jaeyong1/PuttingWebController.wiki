@@ -33,7 +33,7 @@ smbus를 설치
 
 이렇게 하면  /dev/i2c-0 또는  /dev/i2c-1 에 있는 모든 주소가 검색되고 표시되는데, 0x40에 PWM드라이버가 뜨면 정상
 
-![0x40](https://cdn-learn.adafruit.com/assets/assets/000/001/700/medium800/raspberry_pi_i2cdetect.png?1396775470)
+![0x40](https://github.com/jaeyong1/PuttingWebController/blob/master/_github_img/dev_i2c-0.jpg)
 
 
 
