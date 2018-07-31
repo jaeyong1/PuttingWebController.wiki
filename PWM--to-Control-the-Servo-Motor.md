@@ -37,11 +37,11 @@ smbus를 설치
 
 
 
-## 샘플코드 실행
+# 샘플코드 실행
 
 (https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/using-the-adafruit-library)
 
-# 코드 다운로드
+## 코드 다운로드
 
 /home/pi 에서 실행. 
 
@@ -53,7 +53,7 @@ smbus를 설치
     # if you have python3 installed:
     sudo python3 setup.py install 
 
-# 테스트코드 실행
+## 테스트코드 실행
 
     cd examples
     sudo python simpletest.py
