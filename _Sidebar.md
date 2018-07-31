@@ -7,11 +7,13 @@
 
 # 소프트웨어
 * [Architecture][archi]
+
 # 웹 컨트롤러
 * [페이지구성][webctrl]
 * [데이터베이스][webdb]
 
 # RaspberryPi 설정
+* [OS설치][raspbian]
 * [Samba setting][setsamba]
 * [Run automatically after boot][autostart]
 
@@ -22,5 +24,6 @@
 [archi]: https://github.com/jaeyong1/PuttingWebController/wiki/Software
 [webctrl]: https://github.com/jaeyong1/PuttingWebController/wiki/Web-Controller
 [webdb]: https://github.com/jaeyong1/PuttingWebController/wiki/Database-in-Web
+[raspbian]: https://github.com/jaeyong1/PuttingWebController/wiki/Raspbian-installation-and-setup
 [setsamba]: https://github.com/jaeyong1/PuttingWebController/wiki/Enable-Samba-service
 [autostart]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
