@@ -23,6 +23,7 @@ smbus를 설치
     sudo i2cdetect -y 0
 
 옛날 Pi보드면 i2c가 포트1에 물려있음.
+
     sudo i2cdetect -y 1
 
 
