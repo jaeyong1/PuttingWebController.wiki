@@ -27,4 +27,4 @@
 [raspbian]: https://github.com/jaeyong1/PuttingWebController/wiki/Raspbian-installation-and-setup
 [setsamba]: https://github.com/jaeyong1/PuttingWebController/wiki/Enable-Samba-service
 [autostart]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
-[pwm]: https://github.com/jaeyong1/PuttingWebController/wiki/PWM--to-Control-the-Servo-Mot
+[pwm]: https://github.com/jaeyong1/PuttingWebController/wiki/PWM--to-Control-the-Servo-Motor
