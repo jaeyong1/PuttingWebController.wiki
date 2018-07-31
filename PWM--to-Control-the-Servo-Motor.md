@@ -58,3 +58,4 @@ smbus를 설치
     cd examples
     sudo python simpletest.py
 
+Ctrl+C로 실행 종료
