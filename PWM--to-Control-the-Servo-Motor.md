@@ -1,5 +1,5 @@
 
-# PWM 드라이버에 관한 소개
+# PWM 드라이버(PCA9685)에 관한 소개
 
 https://www.youtube.com/watch?v=cTn5aD8ADgA
 
