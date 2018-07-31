@@ -37,7 +37,24 @@ smbus를 설치
 
 
 
-## PCA9685 16채널 PWM 드라이버 샘플코드
+## 샘플코드 실행
 
-http://abyz.me.uk/rpi/pigpio/examples.html#Python_PCA9685_py
+(https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/using-the-adafruit-library)
+
+# 코드 다운로드
+
+/home/pi 에서 실행. 
+
+    sudo apt-get install git build-essential python-dev
+    cd ~
+    git clone https://github.com/adafruit/Adafruit_Python_PCA9685.git
+    cd Adafruit_Python_PCA9685
+    sudo python setup.py install 
+    # if you have python3 installed:
+    sudo python3 setup.py install 
+
+# 테스트코드 실행
+
+    cd examples
+    sudo python simpletest.py
 
