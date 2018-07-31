@@ -3,9 +3,14 @@
 
 https://www.youtube.com/watch?v=cTn5aD8ADgA
 
-# 참고 사이트
+# 드라이버 소개 사이트
 
-Adafruit 16 Channel servo driver with Raspbeerry Pi
+https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/configuring-your-pi-for-i2c
+
+smbus를 설치
+    sudo apt-get install python-smbus
+    sudo apt-get install i2c-tools
+
 
 
 
