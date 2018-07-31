@@ -3,6 +3,10 @@
 
 https://www.youtube.com/watch?v=cTn5aD8ADgA
 
+# 회로 연결
+
+![](https://github.com/jaeyong1/PuttingWebController/blob/master/_github_img/pca9685.jpg)
+
 # I2C사용 준비
 
 https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/configuring-your-pi-for-i2c
