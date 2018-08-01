@@ -6,5 +6,5 @@ Jython: Python for the Java Platform
 
 JAR다운로드 : http://www.jython.org/downloads.html
 
-사용법(한글) : http://jythonbook-ko.readthedocs.io/en/latest/Scripting.html
+사용법(한글) : http://jythonbook-ko.readthedocs.io/en/latest/JythonAndJavaIntegration.html
 
