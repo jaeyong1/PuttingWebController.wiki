@@ -7,6 +7,7 @@
 
 # Software
 * [Architecture][archi]
+* [Jython][jython]
 
 # Web Controller
 * [페이지구성][webctrl]
@@ -18,10 +19,12 @@
 * [Run automatically after boot][autostart]
 * [PWM제어][pwm]
 
+
 [home]: https://github.com/jaeyong1/PuttingWebController/wiki
 [hwcomp]: https://github.com/jaeyong1/PuttingWebController/wiki/Components
 [hwconn]: https://github.com/jaeyong1/PuttingWebController/wiki/Hardware-Connections
 [archi]: https://github.com/jaeyong1/PuttingWebController/wiki/Software
+[jython]: https://github.com/jaeyong1/PuttingWebController/wiki/JAVA-Python-API-call
 [webctrl]: https://github.com/jaeyong1/PuttingWebController/wiki/Web-Controller
 [webdb]: https://github.com/jaeyong1/PuttingWebController/wiki/Database-in-Web
 [raspbian]: https://github.com/jaeyong1/PuttingWebController/wiki/Raspbian-installation-and-setup
