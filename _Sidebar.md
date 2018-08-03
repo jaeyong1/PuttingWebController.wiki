@@ -18,7 +18,7 @@
 * [Samba setting][setsamba]
 * [Run automatically after boot][autostart]
 * [PWM제어][pwm]
-
+* [중복실행방지][onlyone]
 
 [home]: https://github.com/jaeyong1/PuttingWebController/wiki
 [hwcomp]: https://github.com/jaeyong1/PuttingWebController/wiki/Components
@@ -31,3 +31,4 @@
 [setsamba]: https://github.com/jaeyong1/PuttingWebController/wiki/Enable-Samba-service
 [autostart]: https://github.com/jaeyong1/PuttingWebController/wiki/Bootup-start
 [pwm]: https://github.com/jaeyong1/PuttingWebController/wiki/PWM--to-Control-the-Servo-Motor
+[onlyone]: https://github.com/jaeyong1/PuttingWebController/wiki/only-one-instance
