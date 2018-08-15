@@ -4,11 +4,13 @@
 
 
 스크립트 등록
+
     sudo chown pi:pi /etc/init.d/puttingclient
     sudo chmod 755 /etc/init.d/puttingclient
     sudo update-rc.d puttingclient defaults
     sudo reboot
 
 수동시작/정지
+
     sudo /etc/init.d/puttingclient start
     sudo /etc/init.d/puttingclient stop
