@@ -1,0 +1,5 @@
+참고자료1.(스크립트생성) http://www.rasplay.org/?p=4854
+
+참고자료2.(디버깅) https://confluence.atlassian.com/kb/starting-service-on-linux-throws-a-no-such-file-or-directory-error-794203722.html
+
+
