@@ -2,6 +2,10 @@
 
 참고자료2.(디버깅) https://confluence.atlassian.com/kb/starting-service-on-linux-throws-a-no-such-file-or-directory-error-794203722.html
 
+스크립트 init.d로 복사
+
+    cp /home/pi/PuttingWebController/RPi_FieldController/initdscript/puttingclient /etc/init.d/
+
 
 스크립트 등록
 
