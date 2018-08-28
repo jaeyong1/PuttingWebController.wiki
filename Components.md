@@ -4,7 +4,7 @@
 
 [소켓 점퍼케이블 3P ](https://www.eleparts.co.kr/goods/view?no=430) 340원
 
-[https://www.eleparts.co.kr/goods/view?no=4767](PH01(2.54)-SS40P-11.5MM) 145원
+[PH01(2.54)-SS40P-11.5MM](https://www.eleparts.co.kr/goods/view?no=4767) 145원
 
 [투명 브레드보드 [ELB-80T] ](https://www.eleparts.co.kr/goods/view?no=12154)
 
