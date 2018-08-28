@@ -6,6 +6,12 @@
 
 [PH01(2.54)-SS40P-11.5MM](https://www.eleparts.co.kr/goods/view?no=4767) 145원
 
-[투명 브레드보드 [ELB-80T] ](https://www.eleparts.co.kr/goods/view?no=12154)
+[투명 브레드보드 [ELB-80T] ](https://www.eleparts.co.kr/goods/view?no=12154) 2,750원
 
 [MG-996R 서보모터](https://www.eleparts.co.kr/goods/view?no=2570499) 6,500원
+
+[소켓 점퍼케이블 DC-40P 20CM (M/F) ](https://www.eleparts.co.kr/goods/view?no=2730115) 3,000원
+
+[SMPS아답터 DC 5V/5A (2.1*5.5) DESK타입](https://www.eleparts.co.kr/goods/view?no=3190734) 13,800원
+
+[국산 파워 8자 케이블 [AC 250V/2.5A] 벌크](https://www.eleparts.co.kr/goods/view?no=6508639) 1,340원
