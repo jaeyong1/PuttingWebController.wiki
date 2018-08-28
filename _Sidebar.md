@@ -3,7 +3,7 @@
 
 # Hardware
 * [부품][hwcomp]
-* [연결도참고자료][hwconn]
+* [핀맵참고자료][hwconn]
 
 # Software
 * [Architecture][archi]
