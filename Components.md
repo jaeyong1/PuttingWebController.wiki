@@ -15,3 +15,5 @@
 [SMPS아답터 DC 5V/5A (2.1*5.5) DESK타입](https://www.eleparts.co.kr/goods/view?no=3190734) 13,800원
 
 [국산 파워 8자 케이블 [AC 250V/2.5A] 벌크](https://www.eleparts.co.kr/goods/view?no=6508639) 1,340원
+
+[PCA9685 Driver module](http://www.ic114.com/WebSite/SITE/sc/00V0.ASPX?ID_P=P0085579) 4,500원
